@@ -1,0 +1,217 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:'Segoe UI',sans-serif;
+
+    background:linear-gradient(135deg,#0f0f0f,#232323);
+
+    min-height:100vh;
+
+}
+
+.login-container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+}
+
+.login-card{
+
+    width:450px;
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+
+    animation:fadeIn .8s;
+
+}
+
+.logo{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+.logo img{
+
+    width:95px;
+
+}
+
+.login-card h2{
+
+    text-align:center;
+
+    color:#D4AF37;
+
+    font-weight:700;
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+    line-height:38px;
+
+}
+
+.login-card p{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-bottom:30px;
+
+}
+
+.form-group{
+
+    margin-bottom:20px;
+
+}
+
+.form-group label{
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+    display:block;
+
+}
+
+.form-control{
+
+    height:48px;
+
+    border-radius:10px;
+
+    border:1px solid #ddd;
+
+}
+
+.form-control:focus{
+
+    border-color:#D4AF37;
+
+    box-shadow:0 0 8px rgba(212,175,55,.4);
+
+}
+
+.input-group-text{
+
+    background:#D4AF37;
+
+    color:#000;
+
+    border:none;
+
+}
+
+.btn-login{
+
+    background:#D4AF37;
+
+    color:#000;
+
+    font-weight:bold;
+
+    height:50px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.btn-login:hover{
+
+    background:#b8860b;
+
+    color:#fff;
+
+    transform:translateY(-2px);
+
+}
+
+.register{
+
+    text-align:center;
+
+    margin-top:25px;
+
+}
+
+.register a{
+
+    color:#D4AF37;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.register a:hover{
+
+    text-decoration:underline;
+
+}
+
+.copyright{
+
+    margin-top:30px;
+
+    text-align:center;
+
+    color:#888;
+
+    font-size:13px;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
